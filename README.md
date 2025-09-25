@@ -1,0 +1,1 @@
+# samprit_AR1
